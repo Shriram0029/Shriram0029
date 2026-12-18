@@ -72,15 +72,15 @@ def render_snake(weeks: list[list[int]], theme_name: str, t: dict[str, Any]) -> 
   <title id="snk-title">Contribution Snake — {theme_name.title()} Theme</title>
   <desc id="snk-desc">Animated Neural Blueprint contribution snake traversing the 52-week GitHub contribution grid.</desc>
   <defs>
-    <path id="snake-track" d="{snake_path}" />
+    <path id="snake-track" d="{snake_path}" pathLength="1000" />
     <style>
       .snake-trail {{
-        stroke-dasharray: 28 2000;
+        stroke-dasharray: 18 1000;
         animation: snakeMove 18s linear infinite;
       }}
       @keyframes snakeMove {{
         from {{ stroke-dashoffset: 0; }}
-        to {{ stroke-dashoffset: -2028; }}
+        to {{ stroke-dashoffset: -1018; }}
       }}
       @media (prefers-reduced-motion: reduce) {{
         .snake-trail {{ animation: none; stroke-dasharray: none; opacity: 0.35; }}

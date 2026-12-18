@@ -157,12 +157,51 @@ Final-year **B.Tech Artificial Intelligence and Machine Learning** undergraduate
 - **Oracle Cloud Infrastructure 2025 AI Foundations Associate** — Oracle
 - **SnowPro Associate: Platform Certification** — Snowflake
 
-<!--
-  Phase 2.12 Pending Dynamic Assets (Do not uncomment until generated):
-  - 06 / CONTRIBUTION INTELLIGENCE: ./assets/contributions/city-dark.svg | city-light.svg
-  - 07 / DEVELOPER ANALYTICS: ./assets/analytics/dashboard-dark.svg | dashboard-light.svg
-  - Contribution Snake: ./assets/contributions/snake-dark.svg | snake-light.svg
--->
+<!-- 06 / CONTRIBUTION INTELLIGENCE -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/06-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/06-light.svg" />
+    <img alt="06 / Contribution Intelligence" src="./assets/headers/06-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/city-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/city-light.svg" />
+    <img alt="3D Isometric GitHub Contribution Cityscape for Shriram0029" src="./assets/contributions/city-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/snake-light.svg" />
+    <img alt="Animated GitHub Contribution Snake for Shriram0029" src="./assets/contributions/snake-light.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+<!-- 07 / DEVELOPER ANALYTICS -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/07-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/07-light.svg" />
+    <img alt="07 / Developer Analytics" src="./assets/headers/07-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg" />
+    <img alt="Developer Analytics Dashboard for Shriram0029" src="./assets/analytics/dashboard-light.svg" width="100%" />
+  </picture>
+</p>
+
+<sub>Metrics cover the trailing 12-month contribution calendar and owned, public, non-fork, non-archived repositories (language distribution measured by code byte volume).</sub>
 
 ---
 

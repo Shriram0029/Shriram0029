@@ -288,7 +288,7 @@ def aggregate_metrics(username: str, token: str, today_str: str | None = None) -
     monthly: dict[str, int] = defaultdict(int)
     for d in normalized_days:
         monthly[d["date"][:7]] += d["contributionCount"]
-    monthly_series = [{"month": k, "count": monthly[k]} for k in sorted(monthly.keys())[-12:]]
+    monthly_series = [{"month": k, "count": monthly[k]} for k in sorted(monthly.keys())]
 
     eligible_repos = [r for r in all_repos if not r.get("isArchived")]
     total_stars = sum(r.get("stargazerCount", 0) for r in eligible_repos)

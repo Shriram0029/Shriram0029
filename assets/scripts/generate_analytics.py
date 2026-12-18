@@ -84,14 +84,17 @@ def render_dashboard(metrics: dict[str, Any], theme_name: str, t: dict[str, str]
   </g>"""
         )
 
-    # Monthly activity bars
+    # Monthly activity bars (supports up to 13 buckets for rolling 365-day calendars)
     MONTH_ABBR = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     monthly = metrics.get("monthly_contributions") or []
     max_m = max((m["count"] for m in monthly), default=1) or 1
     bars_svg = []
     prev_yr = ""
-    for i, m in enumerate(monthly[-12:]):
-        bx = 24 + i * 42
+    visible_monthly = monthly[-13:]
+    step_x = 39 if len(visible_monthly) > 12 else 42
+    bar_w = 22 if len(visible_monthly) > 12 else 24
+    for i, m in enumerate(visible_monthly):
+        bx = 24 + i * step_x
         bh = max(4, int((m["count"] / max_m) * 82))
         by = 122 - bh
         yr, mo = m["month"].split("-")
@@ -100,9 +103,9 @@ def render_dashboard(metrics: dict[str, Any], theme_name: str, t: dict[str, str]
             lbl = f"{lbl}'{yr[2:]}"
         prev_yr = yr
         bars_svg.append(
-            f'<rect x="{bx}" y="{by}" width="24" height="{bh}" rx="3" fill="{t["cyan"]}" fill-opacity="0.85" />'
-            f'<text x="{bx + 12}" y="{by - 4}" text-anchor="middle" class="axis" fill="{t["muted"]}">{m["count"]}</text>'
-            f'<text x="{bx + 12}" y="138" text-anchor="middle" class="axis" fill="{t["muted"]}">{html.escape(lbl)}</text>'
+            f'<rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3" fill="{t["cyan"]}" fill-opacity="0.85" />'
+            f'<text x="{bx + bar_w / 2}" y="{by - 4}" text-anchor="middle" class="axis" fill="{t["muted"]}">{m["count"]}</text>'
+            f'<text x="{bx + bar_w / 2}" y="138" text-anchor="middle" class="axis" fill="{t["muted"]}">{html.escape(lbl)}</text>'
         )
 
     # Language distribution bar + legend
