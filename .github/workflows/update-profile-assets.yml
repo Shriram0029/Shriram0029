@@ -4,13 +4,6 @@ on:
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
-  # Temporary trigger for controlled profile-redesign testing (remove before merging to main)
-  push:
-    branches:
-      - profile-redesign
-    paths-ignore:
-      - "assets/contributions/*.svg"
-      - "assets/analytics/*.svg"
 
 concurrency:
   group: update-profile-assets-${{ github.ref_name }}
