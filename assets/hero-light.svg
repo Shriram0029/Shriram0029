@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Shriram Narayanan — AI / ML, Backend, and Software Engineering</title>
+  <desc id="hero-desc">Neural Blueprint hero banner for Shriram Narayanan: Engineering intelligent systems through AI, data, and software.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+
+    <linearGradient id="edge-cyan-violet-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.7" />
+    </linearGradient>
+
+    <radialGradient id="ambient-cyan-light" cx="76%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.06" />
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="blueprint-grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F2328" stroke-opacity="0.055" stroke-width="1" />
+      <path d="M 20 0 L 20 40 M 0 20 L 40 20" fill="none" stroke="#1F2328" stroke-opacity="0.025" stroke-width="0.75" />
+    </pattern>
+
+    <style>
+      .label-mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 2.2px;
+      }
+      .micro-mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 2.4px;
+      }
+      .title-main {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 48px;
+        font-weight: 700;
+        letter-spacing: -0.8px;
+      }
+      .subtitle-main {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 19px;
+        font-weight: 500;
+        letter-spacing: 0.2px;
+      }
+      .statement-main {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15.5px;
+        font-weight: 400;
+      }
+      .pulse-node {
+        animation: nodePulse 4.5s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .pulse-node-delayed {
+        animation: nodePulse 4.5s ease-in-out 2.25s infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .flow-edge {
+        stroke-dasharray: 6 6;
+        animation: edgeFlow 6s linear infinite;
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 0.9; transform: scale(1.16); }
+      }
+      @keyframes edgeFlow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-node, .pulse-node-delayed, .flow-edge {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="340" rx="12" fill="url(#bg-grad-light)" />
+  <rect width="1200" height="340" rx="12" fill="url(#blueprint-grid-light)" />
+  <rect width="1200" height="340" rx="12" fill="url(#ambient-cyan-light)" />
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="11.5" fill="none" stroke="#1F2328" stroke-opacity="0.14" />
+
+  <!-- Blueprint Corner Markers & Coordinate Ticks -->
+  <path d="M 24 40 L 24 24 L 40 24" fill="none" stroke="#0284C7" stroke-opacity="0.6" stroke-width="1.5" />
+  <path d="M 1160 24 L 1176 24 L 1176 40" fill="none" stroke="#0284C7" stroke-opacity="0.6" stroke-width="1.5" />
+  <path d="M 24 300 L 24 316 L 40 316" fill="none" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1.5" />
+  <path d="M 1160 316 L 1176 316 L 1176 300" fill="none" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1.5" />
+
+  <g stroke="#1F2328" stroke-opacity="0.18" stroke-width="1">
+    <line x1="300" y1="0" x2="300" y2="8" />
+    <line x1="600" y1="0" x2="600" y2="10" />
+    <line x1="900" y1="0" x2="900" y2="8" />
+    <line x1="300" y1="332" x2="300" y2="340" />
+    <line x1="600" y1="330" x2="600" y2="340" />
+    <line x1="900" y1="332" x2="900" y2="340" />
+  </g>
+
+  <!-- Left Typography Zone -->
+  <g transform="translate(68, 0)">
+    <rect x="0" y="72" width="18" height="2" fill="#0284C7" />
+    <text x="26" y="77" class="label-mono" fill="#0284C7">ENGINEERING INTELLIGENCE</text>
+
+    <text x="0" y="138" class="title-main" fill="#1F2328">Shriram Narayanan</text>
+
+    <text x="0" y="178" class="subtitle-main" fill="#7C3AED">AI / ML &#183; Backend &#183; Software Engineering</text>
+
+    <text x="0" y="216" class="statement-main" fill="#334155">Engineering intelligent systems through AI, data, and software.</text>
+
+    <!-- Divider + Bridge Trace to Neural Network -->
+    <line x1="0" y1="252" x2="310" y2="252" stroke="#1F2328" stroke-opacity="0.15" stroke-width="1" />
+    <path d="M 310 252 L 520 252 L 548 224 L 620 224" fill="none" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 3" />
+    <circle cx="310" cy="252" r="2" fill="#0284C7" fill-opacity="0.7" />
+
+    <text x="0" y="278" class="micro-mono" fill="#475569">LEARN / BUILD / INNOVATE</text>
+  </g>
+
+  <!-- Right Neural Blueprint Network (Integrated, No Box) -->
+  <g transform="translate(648, 30)">
+    <!-- Background Depth Connections (Secondary) -->
+    <g stroke="#1F2328" stroke-opacity="0.08" stroke-width="1">
+      <line x1="40" y1="54" x2="150" y2="140" />
+      <line x1="40" y1="126" x2="150" y2="226" />
+      <line x1="40" y1="194" x2="150" y2="54" />
+      <line x1="150" y1="54" x2="270" y2="184" />
+      <line x1="150" y1="226" x2="270" y2="96" />
+      <line x1="270" y1="96" x2="380" y2="196" />
+      <line x1="270" y1="184" x2="380" y2="84" />
+    </g>
+
+    <!-- Primary Structural Connections -->
+    <g stroke="#1F2328" stroke-opacity="0.16" stroke-width="1.2">
+      <!-- Input to Hidden 1 -->
+      <line x1="40" y1="54" x2="150" y2="54" />
+      <line x1="40" y1="126" x2="150" y2="54" />
+      <line x1="40" y1="126" x2="150" y2="140" />
+      <line x1="40" y1="194" x2="150" y2="140" />
+      <line x1="40" y1="194" x2="150" y2="226" />
+
+      <!-- Hidden 1 to Hidden 2 -->
+      <line x1="150" y1="54" x2="270" y2="96" />
+      <line x1="150" y1="140" x2="270" y2="96" />
+      <line x1="150" y1="140" x2="270" y2="184" />
+      <line x1="150" y1="226" x2="270" y2="184" />
+
+      <!-- Hidden 2 to Hidden 3 -->
+      <line x1="270" y1="96" x2="380" y2="84" />
+      <line x1="270" y1="96" x2="380" y2="140" />
+      <line x1="270" y1="184" x2="380" y2="140" />
+      <line x1="270" y1="184" x2="380" y2="196" />
+
+      <!-- Hidden 3 to Output -->
+      <line x1="380" y1="84" x2="468" y2="140" />
+      <line x1="380" y1="140" x2="468" y2="140" />
+      <line x1="380" y1="196" x2="468" y2="140" />
+    </g>
+
+    <!-- Active Signal-Flow Paths -->
+    <g fill="none" stroke="url(#edge-cyan-violet-light)" stroke-width="1.6">
+      <line x1="40" y1="126" x2="150" y2="54" class="flow-edge" />
+      <line x1="150" y1="54" x2="270" y2="96" class="flow-edge" />
+      <line x1="270" y1="96" x2="380" y2="140" class="flow-edge" />
+      <line x1="380" y1="140" x2="468" y2="140" class="flow-edge" />
+    </g>
+
+    <!-- Nodes: Input Layer -->
+    <circle cx="40" cy="54" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" opacity="0.85" />
+    <circle cx="40" cy="126" r="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+    <circle cx="40" cy="126" r="11" fill="none" stroke="#0284C7" stroke-width="1" class="pulse-node" />
+    <circle cx="40" cy="194" r="4.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6" />
+
+    <!-- Nodes: Hidden Layer 1 -->
+    <circle cx="150" cy="54" r="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+    <circle cx="150" cy="140" r="5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8" />
+    <circle cx="150" cy="226" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" opacity="0.8" />
+
+    <!-- Nodes: Hidden Layer 2 -->
+    <circle cx="270" cy="96" r="6.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" />
+    <circle cx="270" cy="96" r="12" fill="none" stroke="#7C3AED" stroke-width="1" class="pulse-node-delayed" />
+    <circle cx="270" cy="184" r="5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6" opacity="0.85" />
+
+    <!-- Nodes: Hidden Layer 3 -->
+    <circle cx="380" cy="84" r="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" opacity="0.8" />
+    <circle cx="380" cy="140" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+    <circle cx="380" cy="196" r="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" opacity="0.8" />
+
+    <!-- Node: Output Layer -->
+    <circle cx="468" cy="140" r="7.5" fill="#0284C7" fill-opacity="0.16" stroke="#0284C7" stroke-width="2" />
+    <circle cx="468" cy="140" r="3" fill="#0284C7" />
+    <circle cx="468" cy="140" r="14" fill="none" stroke="#0284C7" stroke-width="1" class="pulse-node" />
+  </g>
+</svg>

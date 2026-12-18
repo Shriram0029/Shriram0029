@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="ico-title ico-desc">
+  <title id="ico-title">Artificial Intelligence and Machine Learning</title>
+  <desc id="ico-desc">Technical icon for Artificial Intelligence and Machine Learning.</desc>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.2"/><circle cx="14" cy="18" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/><circle cx="14" cy="30" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/><circle cx="24" cy="24" r="3" fill="none" stroke="#A78BFA" stroke-width="1.8"/><circle cx="34" cy="18" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/><circle cx="34" cy="30" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/><path d="M 16.5 19 L 21.5 22.5 M 16.5 29 L 21.5 25.5 M 26.5 22.5 L 31.5 19 M 26.5 25.5 L 31.5 29" stroke="#E6EDF3" stroke-opacity="0.55" stroke-width="1.2"/>
+</svg>

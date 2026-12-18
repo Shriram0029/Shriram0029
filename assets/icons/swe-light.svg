@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="ico-title ico-desc">
+  <title id="ico-title">Software Engineering</title>
+  <desc id="ico-desc">Technical icon for Software Engineering.</desc>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#F6F8FA" stroke="rgba(31,35,40,0.14)" />
+  <rect x="10" y="12" width="28" height="24" rx="3" fill="none" stroke="#0284C7" stroke-width="1.5"/><path d="M 18 20 L 14 24 L 18 28 M 30 20 L 34 24 L 30 28 M 25.5 19 L 22.5 29" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

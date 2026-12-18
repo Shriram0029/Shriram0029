@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "city-dark.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#38BDF8",
+    "weakColor": "#94A3B8",
+    "radarColor": "#A78BFA",
+    "growingAnimation": true,
+    "contribColors": [
+      "#161B22",
+      "#1E3A5F",
+      "#0284C7",
+      "#38BDF8",
+      "#A78BFA"
+    ]
+  }
+]
