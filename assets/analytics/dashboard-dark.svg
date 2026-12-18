@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="dash-title dash-desc">
+  <title id="dash-title">Developer Analytics Dashboard — Shriram0029</title>
+  <desc id="dash-desc">GitHub developer analytics for Shriram0029 (Trailing 12 Months).</desc>
+
+  <defs>
+    <linearGradient id="db-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <pattern id="db-grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6EDF3" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <style>
+      .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }
+      .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 26px; font-weight: 700; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 500; }
+      .axis { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="12" fill="url(#db-bg-dark)" />
+  <rect width="1200" height="320" rx="12" fill="url(#db-grid-dark)" />
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="11.5" fill="none" stroke="rgba(230,237,243,0.14)" />
+
+  <g transform="translate(32, 28)">
+    <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#38BDF8" />
+    <text x="18" y="28" class="lbl" fill="#94A3B8">CONTRIBUTIONS (12M)</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">480</text>
+    <text x="18" y="78" class="sub" fill="#38BDF8">22 active days</text>
+  </g>
+  <g transform="translate(320, 28)">
+    <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#A78BFA" />
+    <text x="18" y="28" class="lbl" fill="#94A3B8">PUBLIC REPOSITORIES</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">7</text>
+    <text x="18" y="78" class="sub" fill="#A78BFA">7 stars earned</text>
+  </g>
+  <g transform="translate(608, 28)">
+    <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#38BDF8" />
+    <text x="18" y="28" class="lbl" fill="#94A3B8">PULL REQUESTS &amp; ISSUES</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">2</text>
+    <text x="18" y="78" class="sub" fill="#38BDF8">2 PRs · 0 issues</text>
+  </g>
+  <g transform="translate(896, 28)">
+    <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#A78BFA" />
+    <text x="18" y="28" class="lbl" fill="#94A3B8">CONTRIBUTION STREAK</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">0d</text>
+    <text x="18" y="78" class="sub" fill="#A78BFA">Longest (12M): 3d</text>
+  </g>
+
+  <!-- Bottom Left: Monthly Contributions -->
+  <g transform="translate(32, 140)">
+    <rect width="560" height="152" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <text x="24" y="26" class="lbl" fill="#94A3B8">MONTHLY CONTRIBUTION ACTIVITY (12M)</text>
+    <rect x="24" y="116" width="22" height="6" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="35.0" y="112" text-anchor="middle" class="axis" fill="#94A3B8">26</text><text x="35.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Dec&#x27;25</text>
+<rect x="63" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="74.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">14</text><text x="74.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Jan&#x27;26</text>
+<rect x="102" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="113.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="113.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Feb</text>
+<rect x="141" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="152.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="152.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Mar</text>
+<rect x="180" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="191.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="191.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Apr</text>
+<rect x="219" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="230.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="230.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">May</text>
+<rect x="258" y="40" width="22" height="82" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="269.0" y="36" text-anchor="middle" class="axis" fill="#94A3B8">323</text><text x="269.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Jun</text>
+<rect x="297" y="103" width="22" height="19" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="308.0" y="99" text-anchor="middle" class="axis" fill="#94A3B8">77</text><text x="308.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Jul</text>
+<rect x="336" y="115" width="22" height="7" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="347.0" y="111" text-anchor="middle" class="axis" fill="#94A3B8">28</text><text x="347.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Aug</text>
+<rect x="375" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="386.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">5</text><text x="386.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Sep</text>
+<rect x="414" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="425.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="425.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Oct</text>
+<rect x="453" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="464.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">7</text><text x="464.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Nov</text>
+<rect x="492" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="503.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="503.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Dec</text>
+  </g>
+
+  <!-- Bottom Right: Language Distribution -->
+  <g transform="translate(608, 140)">
+    <rect width="560" height="152" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <text x="24" y="26" class="lbl" fill="#94A3B8">REPOSITORY LANGUAGE DISTRIBUTION (BY CODE VOLUME)</text>
+    <rect x="24" y="54" width="512" height="12" rx="3" fill="rgba(230,237,243,0.08)" />
+    <rect x="24" y="54" width="480" height="12" rx="2" fill="#38BDF8" />
+<rect x="506" y="54" width="10" height="12" rx="2" fill="#A78BFA" />
+<rect x="518" y="54" width="9" height="12" rx="2" fill="#0EA5E9" />
+<rect x="529" y="54" width="4" height="12" rx="2" fill="#8B5CF6" />
+<rect x="535" y="54" width="4" height="12" rx="2" fill="#64748B" />
+<rect x="541" y="54" width="4" height="12" rx="2" fill="#94A3B8" />
+    <circle cx="29" cy="88" r="4" fill="#38BDF8" /><text x="39" y="92" class="sub" fill="#E6EDF3">Python (94.5%)</text>
+<circle cx="201" cy="88" r="4" fill="#A78BFA" /><text x="211" y="92" class="sub" fill="#E6EDF3">Jupyter Notebook (2.1%)</text>
+<circle cx="373" cy="88" r="4" fill="#0EA5E9" /><text x="383" y="92" class="sub" fill="#E6EDF3">Cython (1.8%)</text>
+<circle cx="29" cy="112" r="4" fill="#8B5CF6" /><text x="39" y="116" class="sub" fill="#E6EDF3">C (0.8%)</text>
+<circle cx="201" cy="112" r="4" fill="#64748B" /><text x="211" y="116" class="sub" fill="#E6EDF3">C++ (0.2%)</text>
+<circle cx="373" cy="112" r="4" fill="#94A3B8" /><text x="383" y="116" class="sub" fill="#E6EDF3">Other (0.5%)</text>
+  </g>
+</svg>

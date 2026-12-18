@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "city-light.svg",
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#1F2328",
+    "strongColor": "#0284C7",
+    "weakColor": "#475569",
+    "radarColor": "#7C3AED",
+    "growingAnimation": true,
+    "contribColors": [
+      "#EBEDF0",
+      "#BAE6FD",
+      "#38BDF8",
+      "#0284C7",
+      "#7C3AED"
+    ]
+  }
+]

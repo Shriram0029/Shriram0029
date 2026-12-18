@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="eco-title eco-desc">
+  <title id="eco-title">Technology Ecosystem — Shriram Narayanan</title>
+  <desc id="eco-desc">Hub-and-spoke technology ecosystem showing Languages, AI &amp; Machine Learning, Backend &amp; APIs, Databases &amp; Storage, Dev Tools, and Enterprise Platforms.</desc>
+
+  <defs>
+    <linearGradient id="eco-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="hub-glow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="eco-grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6EDF3" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <path id="hub-p1" d="M 530 248 L 460 248 L 420 106 L 404 106" />
+    <path id="hub-p2" d="M 522 270 L 404 270" />
+    <path id="hub-p3" d="M 530 292 L 460 292 L 420 434 L 404 434" />
+    <path id="hub-p4" d="M 670 248 L 740 248 L 780 106 L 796 106" />
+    <path id="hub-p5" d="M 678 270 L 796 270" />
+    <path id="hub-p6" d="M 670 292 L 740 292 L 780 434 L 796 434" />
+    <style>
+      .mod-num {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+      }
+      .mod-title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+      }
+      .pill-txt {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+      }
+      .hub-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+      .sig-flow {
+        stroke-dasharray: 6 6;
+        animation: ecoDash 4s linear infinite;
+      }
+      .core-pulse {
+        animation: ecoPulse 4s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes ecoDash {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes ecoPulse {
+        0%, 100% { transform: scale(1); opacity: 0.75; }
+        50% { transform: scale(1.1); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sig-flow, .core-pulse { animation: none; opacity: 0.85; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="540" rx="12" fill="url(#eco-bg-dark)" />
+  <rect width="1200" height="540" rx="12" fill="url(#eco-grid-dark)" />
+  <rect x="0.5" y="0.5" width="1199" height="539" rx="11.5" fill="none" stroke="rgba(230,237,243,0.14)" />
+
+  <!-- Circuit Connections & Energy Pulses -->
+  <g fill="none">
+    <use href="#hub-p1" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p1" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <use href="#hub-p2" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p2" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <use href="#hub-p3" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p3" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <use href="#hub-p4" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p4" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <use href="#hub-p5" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p5" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <use href="#hub-p6" stroke="#E6EDF3" stroke-opacity="0.14" stroke-width="1.2" /><use href="#hub-p6" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.4" class="sig-flow" />
+    <circle r="2.5" fill="#38BDF8"><animateMotion dur="3.2s" begin="0.0s" repeatCount="indefinite"><mpath href="#hub-p1" /></animateMotion></circle>
+    <circle r="2.5" fill="#A78BFA"><animateMotion dur="3.5s" begin="0.5s" repeatCount="indefinite"><mpath href="#hub-p2" /></animateMotion></circle>
+    <circle r="2.5" fill="#38BDF8"><animateMotion dur="3.8s" begin="1.0s" repeatCount="indefinite"><mpath href="#hub-p3" /></animateMotion></circle>
+    <circle r="2.5" fill="#A78BFA"><animateMotion dur="4.1s" begin="1.5s" repeatCount="indefinite"><mpath href="#hub-p4" /></animateMotion></circle>
+    <circle r="2.5" fill="#38BDF8"><animateMotion dur="4.4s" begin="2.0s" repeatCount="indefinite"><mpath href="#hub-p5" /></animateMotion></circle>
+    <circle r="2.5" fill="#A78BFA"><animateMotion dur="4.7s" begin="2.5s" repeatCount="indefinite"><mpath href="#hub-p6" /></animateMotion></circle>
+  </g>
+
+  <!-- Central Engineering Core -->
+  <g transform="translate(600, 270)">
+    <circle r="86" fill="url(#hub-glow-dark)" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite" />
+      <circle r="76" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 8" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite" />
+      <circle r="58" fill="none" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="16 8 4 8" />
+      <circle cx="58" cy="0" r="2.5" fill="#A78BFA" />
+      <circle cx="-58" cy="0" r="2.5" fill="#38BDF8" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="50s" repeatCount="indefinite" />
+      <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
+    </g>
+    <circle r="22" fill="#161B22" stroke="#38BDF8" stroke-width="1.5" class="core-pulse" />
+    <text x="0" y="3.5" text-anchor="middle" class="hub-label" fill="#E6EDF3">STACK</text>
+  </g>
+
+  <!-- Categorized Technology Modules -->
+  <g transform="translate(44, 42)" class="mod-1">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#38BDF8" />
+    <text x="18" y="29" class="mod-num" fill="#38BDF8">01</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ LANGUAGES</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="70" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="53.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Python</text>
+      <rect x="96" y="56" width="56" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="124.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Java</text>
+      <rect x="160" y="56" width="56" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="188.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">C</text>
+      <rect x="224" y="56" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="275.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">JavaScript</text>
+  </g>
+
+  <g transform="translate(44, 206)" class="mod-2">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#A78BFA" />
+    <text x="18" y="29" class="mod-num" fill="#A78BFA">02</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ AI &amp; MACHINE LEARNING</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="69.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">TensorFlow</text>
+      <rect x="128" y="56" width="118" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="187.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Scikit-learn</text>
+      <rect x="18" y="88" width="126" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="81.0" y="104" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Deep Learning</text>
+      <rect x="152" y="88" width="56" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="180.0" y="104" text-anchor="middle" class="pill-txt" fill="#E6EDF3">NLP</text>
+      <rect x="216" y="88" width="56" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="244.0" y="104" text-anchor="middle" class="pill-txt" fill="#E6EDF3">ML</text>
+  </g>
+
+  <g transform="translate(44, 370)" class="mod-3">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#38BDF8" />
+    <text x="18" y="29" class="mod-num" fill="#38BDF8">03</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ BACKEND &amp; APIS</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="78" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="57.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">FastAPI</text>
+      <rect x="104" y="56" width="70" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="139.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Django</text>
+      <rect x="182" y="56" width="62" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="213.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Flask</text>
+      <rect x="252" y="56" width="78" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="291.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Node.js</text>
+      <rect x="18" y="88" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="69.0" y="104" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Express.js</text>
+  </g>
+
+  <g transform="translate(796, 42)" class="mod-4">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#A78BFA" />
+    <text x="18" y="29" class="mod-num" fill="#A78BFA">04</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ DATABASES &amp; STORAGE</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="69.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">PostgreSQL</text>
+      <rect x="128" y="56" width="62" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="159.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">MySQL</text>
+      <rect x="198" y="56" width="78" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="237.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">MongoDB</text>
+      <rect x="18" y="88" width="86" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="61.0" y="104" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Supabase</text>
+  </g>
+
+  <g transform="translate(796, 206)" class="mod-5">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#38BDF8" />
+    <text x="18" y="29" class="mod-num" fill="#38BDF8">05</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ DEV TOOLS</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="56" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="46.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Git</text>
+      <rect x="82" y="56" width="70" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="117.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">GitHub</text>
+      <rect x="160" y="56" width="78" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="199.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">VS Code</text>
+      <rect x="246" y="56" width="78" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="285.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Postman</text>
+  </g>
+
+  <g transform="translate(796, 370)" class="mod-6">
+    <rect width="360" height="128" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
+    <rect x="0" y="14" width="3" height="20" rx="1.5" fill="#A78BFA" />
+    <text x="18" y="29" class="mod-num" fill="#A78BFA">06</text>
+    <text x="42" y="29" class="mod-title" fill="#94A3B8">/ ENTERPRISE PLATFORMS</text>
+    <line x1="18" y1="42" x2="342" y2="42" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="18" y="56" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="69.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">Power Apps</text>
+      <rect x="128" y="56" width="102" height="24" rx="5" fill="#0D1117" stroke="rgba(230,237,243,0.14)" /><text x="179.0" y="72" text-anchor="middle" class="pill-txt" fill="#E6EDF3">SharePoint</text>
+  </g>
+</svg>

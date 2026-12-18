@@ -1,0 +1,14 @@
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & credentials
+.env
+.env.*
+
+# Temporary pipeline & CI staging directories
+staging/
+downloaded_assets/
+profile-3d-contrib/
+assets/analytics/metrics.json

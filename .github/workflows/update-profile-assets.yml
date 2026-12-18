@@ -1,0 +1,118 @@
+name: Update Neural Blueprint Dynamic Assets
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-profile-assets-${{ github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Verify Approved Branch
+        run: |
+          if [[ "${{ github.ref_name }}" != "main" && "${{ github.ref_name }}" != "profile-redesign" ]]; then
+            echo "Unapproved branch: ${{ github.ref_name }}"
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Generate 3D Contribution Cityscape (Dark)
+        uses: yoshi389111/github-profile-3d-contrib@7173bbd078b94740e882cc369194317adc2ec7f8 # 0.8.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: assets/contributions/config-dark.json
+
+      - name: Generate 3D Contribution Cityscape (Light)
+        uses: yoshi389111/github-profile-3d-contrib@7173bbd078b94740e882cc369194317adc2ec7f8 # 0.8.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: assets/contributions/config-light.json
+
+      - name: Fetch GitHub Metrics & Generate Snake + Analytics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          METRICS_OUT: /tmp/metrics.json
+          METRICS_IN: /tmp/metrics.json
+          ANALYTICS_OUT_DIR: staging/analytics
+          SNAKE_OUT_DIR: staging/contributions
+        run: |
+          mkdir -p staging/contributions staging/analytics
+          mv profile-3d-contrib/city-dark.svg staging/contributions/city-dark.svg
+          mv profile-3d-contrib/city-light.svg staging/contributions/city-light.svg
+          rm -rf profile-3d-contrib
+          python3 assets/scripts/fetch_github_metrics.py
+          python3 assets/scripts/generate_analytics.py
+          python3 assets/scripts/generate_snake.py
+
+      - name: Validate Staged SVGs
+        run: python3 assets/scripts/validate_svgs.py staging
+
+      - name: Upload Validated Assets
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: neural-blueprint-assets
+          path: staging/
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Download Validated Assets
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: neural-blueprint-assets
+          path: downloaded_assets/
+
+      - name: Revalidate Downloaded Assets
+        run: python3 assets/scripts/validate_svgs.py downloaded_assets
+
+      - name: Copy Validated Assets & Publish Safely
+        run: |
+          TARGET_BRANCH="${{ github.ref_name }}"
+          REMOTE_SHA="$(git ls-remote origin "refs/heads/${TARGET_BRANCH}" | awk '{print $1}')"
+          if [[ -z "${REMOTE_SHA}" || "${REMOTE_SHA}" != "${{ github.sha }}" ]]; then
+            echo "Remote branch ${TARGET_BRANCH} moved (${REMOTE_SHA} != ${{ github.sha }}). Aborting publication."
+            exit 1
+          fi
+          mkdir -p assets/contributions assets/analytics
+          cp downloaded_assets/contributions/city-dark.svg assets/contributions/city-dark.svg
+          cp downloaded_assets/contributions/city-light.svg assets/contributions/city-light.svg
+          cp downloaded_assets/contributions/snake-dark.svg assets/contributions/snake-dark.svg
+          cp downloaded_assets/contributions/snake-light.svg assets/contributions/snake-light.svg
+          cp downloaded_assets/analytics/dashboard-dark.svg assets/analytics/dashboard-dark.svg
+          cp downloaded_assets/analytics/dashboard-light.svg assets/analytics/dashboard-light.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions/city-dark.svg assets/contributions/city-light.svg assets/contributions/snake-dark.svg assets/contributions/snake-light.svg assets/analytics/dashboard-dark.svg assets/analytics/dashboard-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(assets): update dynamic contribution and analytics SVGs"
+            git push origin "HEAD:refs/heads/${TARGET_BRANCH}"
+          else
+            echo "No asset changes detected."
+          fi

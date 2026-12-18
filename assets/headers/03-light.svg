@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-labelledby="hdr-title hdr-desc">
+  <title id="hdr-title">03 / TECHNOLOGY ECOSYSTEM</title>
+  <desc id="hdr-desc">Neural Blueprint section header for TECHNOLOGY ECOSYSTEM.</desc>
+  <defs>
+    <style>
+      .sec-num {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+      }
+      .sec-title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+      .sig-trace {
+        stroke-dasharray: 6 6;
+        animation: traceFlow 5s linear infinite;
+      }
+      .node-pulse {
+        animation: nodeGlow 3.6s ease-in-out infinite;
+      }
+      @keyframes traceFlow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sig-trace, .node-pulse { animation: none; opacity: 0.85; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left Blueprint Accent -->
+  <rect x="0" y="14" width="3" height="28" rx="1.5" fill="#0284C7" />
+  <text x="16" y="33" class="sec-num" fill="#0284C7">03</text>
+  <text x="44" y="33" class="sec-num" fill="#7C3AED">/</text>
+  <text x="64" y="33" class="sec-title" fill="#1F2328">TECHNOLOGY ECOSYSTEM</text>
+
+  <!-- Animated Circuit Pathway -->
+  <line x1="349" y1="28" x2="1120" y2="28" stroke="#1F2328" stroke-opacity="0.14" stroke-width="1" />
+  <line x1="349" y1="28" x2="1120" y2="28" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2" class="sig-trace" />
+  <circle cx="349" cy="28" r="3" fill="#0284C7" class="node-pulse" />
+  <circle cx="1120" cy="28" r="2.5" fill="#7C3AED" class="node-pulse" />
+  <path d="M 1120 28 L 1144 28 L 1156 18 L 1184 18" fill="none" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.2" />
+  <circle cx="1184" cy="18" r="2.5" fill="#0284C7" />
+</svg>
