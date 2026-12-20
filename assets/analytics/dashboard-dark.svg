@@ -26,8 +26,8 @@
     <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
     <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#38BDF8" />
     <text x="18" y="28" class="lbl" fill="#94A3B8">CONTRIBUTIONS (12M)</text>
-    <text x="18" y="58" class="val" fill="#E6EDF3">486</text>
-    <text x="18" y="78" class="sub" fill="#38BDF8">23 active days</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">477</text>
+    <text x="18" y="78" class="sub" fill="#38BDF8">22 active days</text>
   </g>
   <g transform="translate(320, 28)">
     <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
@@ -47,7 +47,7 @@
     <rect width="272" height="92" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
     <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#A78BFA" />
     <text x="18" y="28" class="lbl" fill="#94A3B8">CONTRIBUTION STREAK</text>
-    <text x="18" y="58" class="val" fill="#E6EDF3">1d</text>
+    <text x="18" y="58" class="val" fill="#E6EDF3">0d</text>
     <text x="18" y="78" class="sub" fill="#A78BFA">Longest (12M): 3d</text>
   </g>
 
@@ -55,7 +55,7 @@
   <g transform="translate(32, 140)">
     <rect width="560" height="152" rx="8" fill="#161B22" stroke="rgba(230,237,243,0.14)" />
     <text x="24" y="26" class="lbl" fill="#94A3B8">MONTHLY CONTRIBUTION ACTIVITY (12M)</text>
-    <rect x="24" y="116" width="22" height="6" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="35.0" y="112" text-anchor="middle" class="axis" fill="#94A3B8">26</text><text x="35.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Dec&#x27;25</text>
+    <rect x="24" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="35.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">17</text><text x="35.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Dec&#x27;25</text>
 <rect x="63" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="74.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">14</text><text x="74.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Jan&#x27;26</text>
 <rect x="102" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="113.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="113.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Feb</text>
 <rect x="141" y="118" width="22" height="4" rx="3" fill="#38BDF8" fill-opacity="0.85" /><text x="152.0" y="114" text-anchor="middle" class="axis" fill="#94A3B8">0</text><text x="152.0" y="138" text-anchor="middle" class="axis" fill="#94A3B8">Mar</text>
