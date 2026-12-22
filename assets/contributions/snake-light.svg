@@ -385,6 +385,7 @@
 <rect x="879" y="114" width="14" height="14" rx="3" fill="#EBEDF0" />
 <rect x="896" y="12" width="14" height="14" rx="3" fill="#EBEDF0" />
 <rect x="896" y="29" width="14" height="14" rx="3" fill="#EBEDF0" />
+<rect x="896" y="46" width="14" height="14" rx="3" fill="#EBEDF0" />
   </g>
 
   <use href="#snake-track" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="snake-trail" /><g><animateMotion dur="18s" repeatCount="indefinite"><mpath href="#snake-track" /></animateMotion><circle r="6" fill="#7C3AED" /><circle r="2.2" fill="#FFFFFF" /></g>
