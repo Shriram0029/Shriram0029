@@ -76,9 +76,9 @@ Final-year **B.Tech Artificial Intelligence and Machine Learning** undergraduate
 | Project | Focus & Purpose | Repository |
 | :--- | :--- | :--- |
 | **SynthGuard** | Public repository exploring AI/security-oriented engineering workflows | [Shriram0029/SynthGuard](https://github.com/Shriram0029/SynthGuard) |
-| **FastAPI Tutorials** | Structured backend API development examples and learning resources using FastAPI | [Shriram0029/FAST_API_TUTORIALS](https://github.com/Shriram0029/FAST_API_TUTORIALS) |
-| **Machine Learning Complete Tutorials** | Educational repository covering core Machine Learning concepts and implementations | [Shriram0029/MACHNE-LEARNING---COMPLETE-TUTORIALS](https://github.com/Shriram0029/MACHNE-LEARNING---COMPLETE-TUTORIALS) |
-| **Content-Based Movie Recommendation System** | Machine Learning project implementing content-based movie recommendations | [Shriram0029/content-based-movie-recommendation-system_ML_Project](https://github.com/Shriram0029/content-based-movie-recommendation-system_ML_Project) |
+| **FastAPI Tutorials** | Structured backend API development examples and learning resources using FastAPI | [Shriram0029/fastapi-tutorials](https://github.com/Shriram0029/fastapi-tutorials) |
+| **Machine Learning Complete Tutorials** | Educational repository covering core Machine Learning concepts and implementations | [Shriram0029/machine-learning-tutorials](https://github.com/Shriram0029/machine-learning-tutorials) |
+| **Content-Based Movie Recommendation System** | Machine Learning project implementing content-based movie recommendations | [Shriram0029/movie-recommendation-system](https://github.com/Shriram0029/movie-recommendation-system) |
 
 ---
 
