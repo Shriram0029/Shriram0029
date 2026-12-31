@@ -47,7 +47,7 @@
     <rect width="272" height="92" rx="8" fill="#F6F8FA" stroke="rgba(31,35,40,0.14)" />
     <rect x="0" y="16" width="3" height="60" rx="1.5" fill="#7C3AED" />
     <text x="18" y="28" class="lbl" fill="#475569">CONTRIBUTION STREAK</text>
-    <text x="18" y="58" class="val" fill="#1F2328">2d</text>
+    <text x="18" y="58" class="val" fill="#1F2328">0d</text>
     <text x="18" y="78" class="sub" fill="#7C3AED">Longest (12M): 3d</text>
   </g>
 
